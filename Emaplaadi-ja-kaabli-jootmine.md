@@ -1,5 +1,5 @@
 # Kaabel
-Jootsin kokku kaabli
+Jootsin kokku kaabli koos Andrega
 ![0](https://github.com/user-attachments/assets/35d89bbe-3308-4775-8775-059a2b0df937)
 
 # Kondensaator
